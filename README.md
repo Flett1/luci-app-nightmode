@@ -45,4 +45,4 @@ git clone https://github.com/Flett1/luci-app-nightmode.git package/luci-app-nigh
 
 ---
 
-**Language:** [🇬🇧 English](README.md) · [🇷🇺 Русский](README.ru.md)
+**Language:** [🇺🇸 English](README.md) · [🇷🇺 Русский](README.ru.md)
